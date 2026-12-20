@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>C4 GYM | Train Hard. Be Strong.</title>
+<meta name="description" content="C4 GYM - ابدأ رحلتك نحو جسم أقوى ولياقة أفضل.">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --red:#ed202b;
+  --dark:#090909;
+  --card:#171717;
+  --white:#fff;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ font-family:'Cairo',sans-serif;
+ background:var(--dark);
+ color:white;
+}
+a{text-decoration:none;color:inherit}
+header{
+ position:sticky;top:0;z-index:100;
+ background:rgba(8,8,8,.95);
+ border-bottom:1px solid #252525;
+ padding:15px 6%;
+ display:flex;justify-content:space-between;
+ align-items:center;
+}
+.logo{font-size:27px;font-weight:900;color:var(--red)}
+.logo span{color:white}
+nav{display:flex;gap:25px;font-size:14px}
+nav a:hover{color:var(--red)}
+.btn{
+ display:inline-block;background:var(--red);
+ padding:12px 25px;border-radius:5px;
+ font-weight:800;transition:.3s;
+}
+.btn:hover{background:#bd101a;transform:translateY(-3px)}
+.hero{
+ min-height:610px;
+ display:flex;align-items:center;
+ padding:80px 8%;
+ background:linear-gradient(90deg,rgba(0,0,0,.93),rgba(0,0,0,.4)),
+ url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1800&q=85') center/cover;
+}
+.hero-content{max-width:650px}
+.hero small{color:var(--red);font-weight:900;letter-spacing:3px}
+.hero h1{font-size:clamp(45px,8vw,85px);line-height:1.2;margin:18px 0}
+.hero h1 span{color:var(--red)}
+.hero p{color:#ccc;font-size:17px;line-height:2;margin-bottom:30px}
+section{padding:85px 7%}
+.section-title{text-align:center;margin-bottom:45px}
+.section-title small{color:var(--red);font-weight:900}
+.section-title h2{font-size:35px;margin-top:8px}
+.section-title h2 span{color:var(--red)}
+.features,.plans,.services{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:22px;
+}
+.card{
+ background:var(--card);padding:30px 23px;
+ border:1px solid #292929;border-radius:10px;
+ transition:.3s;
+}
+.card:hover{border-color:var(--red);transform:translateY(-7px)}
+.icon{font-size:35px;margin-bottom:15px}
+.card h3{font-size:21px;margin-bottom:12px}
+.card p{color:#aaa;line-height:1.9;font-size:14px}
+.plans .card{text-align:center}
+.price{font-size:32px;color:var(--red);font-weight:900;margin:20px 0}
+.price small{font-size:13px;color:#aaa}
+.plan-feature{color:#bbb;line-height:2.5;font-size:14px}
+.highlight{border:1px solid var(--red);position:relative}
+.highlight:before{
+ content:"الأكثر تميزاً";
+ position:absolute;top:-14px;right:50%;
+ transform:translateX(50%);
+ background:var(--red);padding:4px 17px;
+ border-radius:20px;font-size:12px;
+}
+.gallery{
+ display:grid;grid-template-columns:repeat(3,1fr);gap:15px
+}
+.gallery img{
+ width:100%;height:230px;object-fit:cover;
+ border-radius:8px;transition:.3s
+}
+.gallery img:hover{transform:scale(1.03)}
+.cta{
+ text-align:center;
+ background:linear-gradient(120deg,#a90e18,#ed202b);
+ padding:65px 20px;
+}
+.cta h2{font-size:34px;margin-bottom:15px}
+.cta p{margin-bottom:25px}
+.cta .btn{background:white;color:#111}
+footer{
+ padding:35px 7%;text-align:center;
+ background:#050505;color:#888;
+}
+footer strong{color:var(--red)}
+.whatsapp{
+ position:fixed;bottom:22px;left:22px;
+ background:#25d366;color:white;
+ padding:13px 20px;border-radius:40px;
+ font-weight:800;z-index:100;
+ box-shadow:0 5px 20px #0008;
+}
+@media(max-width:700px){
+ nav{display:none}
+ .hero{min-height:560px;padding:60px 7%}
+ section{padding:65px 6%}
+ .gallery{grid-template-columns:repeat(2,1fr)}
+ .gallery img{height:160px}
+ .section-title h2{font-size:28px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="logo">C4 <span>GYM</span></div>
+ <nav>
+  <a href="#home">الرئيسية</a>
+  <a href="#about">عن الجيم</a>
+  <a href="#services">الخدمات</a>
+  <a href="#plans">الاشتراكات</a>
+  <a href="#gallery">المعرض</a>
+  <a href="#contact">تواصل معنا</a>
+ </nav>
+ <a class="btn" href="#plans">اشترك الآن</a>
+</header>
+
+<div class="hero" id="home">
+ <div class="hero-content">
+  <small>WELCOME TO C4 GYM</small>
+  <h1>اصنع جسمك.<br><span>اصنع قوتك.</span></h1>
+  <p>مش مجرد جيم... دي بداية نسخة أقوى منك.
+  ابدأ رحلتك، اكسر حدودك، وحقق أهدافك مع C4 GYM.</p>
+  <a href="#plans" class="btn">اكتشف الاشتراكات ←</a>
+ </div>
+</div>
+
+<section id="about">
+ <div class="section-title">
+  <small>WHO WE ARE</small>
+  <h2>ليه تختار <span>C4 GYM؟</span></h2>
+ </div>
+ <div class="features">
+  <div class="card">
+   <div class="icon">🏋️</div>
+   <h3>أجهزة متطورة</h3>
+   <p>مساحة تدريب مجهزة لمساعدتك على تحقيق أهدافك الرياضية.</p>
+  </div>
+  <div class="card">
+   <div class="icon">💪</div>
+   <h3>مدربون محترفون</h3>
+   <p>متابعة وتوجيه لمساعدتك على التمرين بطريقة صحيحة.</p>
+  </div>
+  <div class="card">
+   <div class="icon">🔥</div>
+   <h3>بيئة محفزة</h3>
+   <p>مكان يشجعك على الاستمرار وتطوير مستواك كل يوم.</p>
+  </div>
+  <div class="card">
+   <div class="icon">🎯</div>
+   <h3>تحقيق أهدافك</h3>
+   <p>ابدأ رحلتك نحو اللياقة والقوة والثقة بالنفس.</p>
+  </div>
+ </div>
+</section>
+
+<section id="services">
+ <div class="section-title">
+  <small>OUR SERVICES</small>
+  <h2>خدمات <span>الجيم</span></h2>
+ </div>
+ <div class="services">
+  <div class="card"><div class="icon">🏋️‍♂️</div><h3>كمال الأجسام</h3><p>تمارين لبناء العضلات وزيادة القوة.</p></div>
+  <div class="card"><div class="icon">🏃</div><h3>الكارديو</h3><p>تمارين لتحسين اللياقة والتحمل.</p></div>
+  <div class="card"><div class="icon">🥇</div><h3>التدريب الشخصي</h3><p>برامج تدريب تناسب أهدافك.</p></div>
+ </div>
+</section>
+
+<section id="plans">
+ <div class="section-title">
+  <small>MEMBERSHIPS</small>
+  <h2>اختار <span>اشتراكك</span></h2>
+  <p style="color:#999;margin-top:12px">باقات الاشتراك المتاحة في C4 GYM</p>
+ </div>
+ <div class="plans">
+  <div class="card">
+   <h3>اشتراك شهري</h3>
+   <div class="price">تواصل معنا</div>
+   <div class="plan-feature">✓ دخول الجيم<br>✓ استخدام الأجهزة<br>✓ بيئة تدريب مميزة</div>
+   <br><a class="btn order" href="#">استفسر الآن</a>
+  </div>
+  <div class="card highlight">
+   <h3>اشتراك 3 شهور</h3>
+   <div class="price">تواصل معنا</div>
+   <div class="plan-feature">✓ مميزات الاشتراك الشهري<br>✓ فترة تدريب أطول<br>✓ استمرارية في التمرين</div>
+   <br><a class="btn order" href="#">استفسر الآن</a>
+  </div>
+  <div class="card">
+   <h3>اشتراك سنوي</h3>
+   <div class="price">تواصل معنا</div>
+   <div class="plan-feature">✓ اشتراك طويل المدى<br>✓ تدريب مستمر<br>✓ فرصة لتحقيق أهدافك</div>
+   <br><a class="btn order" href="#">استفسر الآن</a>
+  </div>
+ </div>
+</section>
+
+<section id="gallery">
+ <div class="section-title">
+  <small>OUR GYM</small>
+  <h2>اكتشف <span>عالم C4</span></h2>
+ </div>
+ <div class="gallery">
+  <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600" alt="Gym">
+  <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=600" alt="Training">
+  <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=600" alt="Workout">
+  <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=600" alt="Fitness">
+  <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?w=600" alt="Exercise">
+  <img src="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?w=600" alt="Gym workout">
+ </div>
+</section>
+
+<div class="cta" id="contact">
+ <h2>مستعد تبدأ التحدي؟</h2>
+ <p>خطوتك الأولى نحو جسم أقوى تبدأ النهارده.</p>
+ <a href="#" class="btn" id="contactBtn">تواصل معنا عبر واتساب</a>
+</div>
+
+<footer>
+ <div class="logo">C4 <span>GYM</span></div>
+ <p style="margin:15px 0">Train Hard. Be Strong. Be C4.</p>
+ <p>© 2026 All Rights Reserved - <strong>C4 GYM</strong></p>
+</footer>
+
+<a class="whatsapp" id="waFloat" href="#">WhatsApp ✆</a>
+
+<script>
+/* ضع رقم واتساب الجيم هنا بكود الدولة بدون + */
+const phone = "201000000000";
+
+const message = encodeURIComponent(
+ "مرحباً، أريد الاستفسار عن اشتراكات C4 GYM"
+);
+const whatsappLink = "https://wa.me/" + phone + "?text=" + message;
+
+document.getElementById("contactBtn").href = whatsappLink;
+document.getElementById("waFloat").href = whatsappLink;
+
+document.querySelectorAll(".order").forEach(btn=>{
+ btn.href = whatsappLink;
+});
+</script>
+
+</body>
+</html>
